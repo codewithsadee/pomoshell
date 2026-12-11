@@ -1,0 +1,26 @@
+{
+  "name": "pomoshell-tuts",
+  "version": "1.0.0",
+  "description": "A CLI pomodoro tool",
+  "main": "./bin/cli.ts",
+  "bin": {
+    "pomoshell": "./bin/cli.ts"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "codewithsadee",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "@opentui/core": "^0.9.7",
+    "@opentui/keymap": "^0.9.7",
+    "commander": "^15.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  }
+}
